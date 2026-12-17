@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Andrew Prado · Biomedical Engineer</title>
+<meta name="claude:search" content="A one-page personal website for job applications, like an online résumé or portfolio, for a biomedical engineer. It shows an introduction, work experience as a timeline, skills, projects, education and contact details. Professional design in deep forest green on a warm sand background with white cards.">
+<meta name="description" content="Andrew Prado, biomedical engineer in San Jose, CA: medical device manufacturing, process qualification and patient-specific 3D anatomical modeling.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0f1712);--alt:light-dark(#f0f7f2,#15201a);--ink:light-dark(#1f2a30,#ece8e2);--soft:light-dark(#5f6b70,#a7b0b3);
+--acc:light-dark(#1f6b45,#5fcf95);--warm:light-dark(#f4b942,#a8761a);--sun:light-dark(#ffe08a,#6e5a12);--line:light-dark(#e7e0d6,#2a3136);
+--card:light-dark(#ffffff,#1b2125);--ph:light-dark(#fff1b8,#4f4510)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:15.5px/1.65 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Plus Jakarta Sans",system-ui,sans-serif;line-height:1.15;margin:0;font-weight:700}
+h2{font-size:clamp(24px,2.8vw,30px);margin-bottom:24px}
+h3{font-size:16.5px;font-weight:600}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+.ph{background:var(--ph);border-radius:3px;padding:0 3px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.note{background:var(--ph);font-size:13px;text-align:center;padding:6px 16px}
+
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;height:60px}
+nav b{font-size:16px;font-weight:700;margin-right:auto}
+nav .links{display:flex;gap:22px}
+nav .links a{text-decoration:none;font-size:14.5px;color:var(--soft);padding:10px 0}
+nav .links a:hover{color:var(--acc)}
+
+.hero{padding:72px 0 80px;background:radial-gradient(60% 80% at 85% 30%,color-mix(in srgb,var(--warm) 75%,transparent),transparent 70%),radial-gradient(40% 60% at 60% 0%,color-mix(in srgb,var(--sun) 55%,transparent),transparent 70%),radial-gradient(50% 70% at 10% 90%,color-mix(in srgb,var(--acc) 30%,transparent),transparent 70%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:48px;align-items:center}
+.hero .hi{color:var(--acc);font-weight:600;font-size:15px;margin-bottom:10px}
+.hero h1{font-size:clamp(32px,4.6vw,46px);letter-spacing:-.015em}
+.hero .role{font-size:clamp(17px,1.8vw,19px);margin:14px 0 12px;font-weight:500;color:var(--soft)}
+.hero p{max-width:34em;margin:0 0 28px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:10px;font-weight:600;font-size:14.5px;text-decoration:none;border:1px solid var(--line);background:var(--card)}
+.btn.solid{background:var(--acc);border-color:var(--acc);color:#fff}
+.btn:hover{filter:brightness(1.05)}
+a:focus-visible{outline:3px solid color-mix(in srgb,var(--acc) 50%,transparent);outline-offset:3px;border-radius:6px}
+.photo{justify-self:center;width:min(100%,280px);aspect-ratio:1;border-radius:50%;background:linear-gradient(140deg,var(--sun),var(--warm) 50%,var(--acc));display:grid;place-items:center;box-shadow:0 20px 50px -20px color-mix(in srgb,var(--acc) 45%,transparent);border:6px solid var(--card)}
+.photo span{font-size:64px;font-weight:700;color:#fff;letter-spacing:.02em}
+
+section{padding:72px 0}
+section:nth-of-type(even){background:var(--alt)}
+.about .wrap{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:48px;align-items:start}
+.about p{margin:0 0 14px;max-width:38em}
+.facts{display:grid;gap:0;border:1px solid var(--line);border-radius:14px;background:var(--card);padding:6px 20px}
+.facts div{padding:12px 0;border-top:1px solid var(--line)}
+.facts div:first-child{border-top:0}
+.facts span{display:block;font-size:13px;color:var(--soft)}
+.facts strong{font-weight:600;font-size:15px}
+
+.jobs{position:relative;border-left:2px solid var(--line);margin-left:6px}
+.job{position:relative;padding:0 0 32px 28px}
+.job:last-child{padding-bottom:0}
+.job::before{content:"";position:absolute;left:-8px;top:5px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--acc)}
+.when{color:var(--soft);font-size:13.5px;margin-bottom:2px}
+.job .at{color:var(--acc);font-weight:500;font-size:14.5px;margin:2px 0 8px}
+.job ul{margin:0;padding-left:18px}
+.job li{margin:3px 0}
+
+.skillgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:20px}
+.skillgrid>div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chip{background:color-mix(in srgb,var(--acc) 18%,transparent);color:var(--ink);border-radius:999px;padding:4px 12px;font-size:13.5px}
+
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px}
+.proj{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:8px;transition:transform .2s,box-shadow .2s}
+.proj:hover{transform:translateY(-2px);box-shadow:0 12px 30px -18px rgba(0,0,0,.35)}
+@media(prefers-reduced-motion:reduce){.proj{transition:none}.proj:hover{transform:none}}
+.proj .tag{font-size:13px;color:var(--soft)}
+.proj p{margin:0;flex:1}
+
+.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px}
+.edu div{padding-left:16px;border-left:3px solid var(--acc)}
+.edu p{margin:4px 0 0;color:var(--soft);font-size:14.5px}
+
+.contact{text-align:center;background:linear-gradient(160deg,color-mix(in srgb,var(--acc) 30%,var(--bg)),color-mix(in srgb,var(--sun) 35%,var(--bg)) 55%,color-mix(in srgb,var(--warm) 55%,var(--bg)))!important}
+.contact h2{margin-bottom:10px}
+.contact p{max-width:32em;margin:0 auto 28px;color:var(--soft)}
+.clist{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:14px;text-align:left}
+.clist a,.clist div{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px;text-decoration:none;min-height:44px}
+.clist a:hover{border-color:var(--acc)}
+.clist span{display:block;font-size:12.5px;color:var(--soft)}
+.clist strong{font-weight:600;font-size:14.5px;overflow-wrap:anywhere}
+footer{padding:24px 0;font-size:13px;color:var(--soft);text-align:center;border-top:1px solid var(--line)}
+
+@media(max-width:800px){
+ .hero{padding:48px 0 56px}
+ .hero .wrap,.about .wrap{grid-template-columns:minmax(0,1fr)}
+ .photo{width:160px;order:-1;justify-self:start}.photo span{font-size:40px}
+ nav .links{display:none}
+ section{padding:56px 0}
+}
+
+/* forest and sand */
+:root,:root[data-theme]{color-scheme:light;--bg:#faf7f0;--alt:#f1ece0;--ink:#1d3b2a;--soft:#5d6b60;--line:#e4dccb;--card:#ffffff;--cink:#1d3b2a;--csoft:#5d6b60;--acc:#2e6b47;--accink:#ffffff;--chip:#e4efe6}
+.facts,.skillgrid>div,.proj,.clist a,.clist div{color:var(--cink);border-color:var(--line)}
+.btn{color:var(--cink);border-color:var(--line)}
+.facts span,.proj .tag,.clist span{color:var(--csoft)}
+.chip{color:var(--cink);background:var(--chip)}
+.btn.solid{background:var(--acc);border-color:var(--acc);color:var(--accink)}
+.hero .hi,.job .at{color:var(--acc)}
+.job::before{border-color:var(--acc)}
+.edu div{border-left-color:var(--acc)}
+nav .links a{color:var(--soft)}nav .links a:hover{color:var(--acc)}
+.hero{background:radial-gradient(55% 75% at 85% 35%,color-mix(in srgb,var(--acc) 16%,transparent),transparent 70%),radial-gradient(45% 65% at 5% 95%,color-mix(in srgb,var(--acc) 9%,transparent),transparent 70%)}
+.photo{background:linear-gradient(140deg,var(--acc),color-mix(in srgb,var(--acc) 60%,var(--ink)));border-color:var(--card)}
+.photo span{color:var(--accink)}
+img.photo{object-fit:cover;object-position:center 30%;display:block;height:auto}
+.contact{background:var(--alt)!important;border-top:3px solid var(--acc)}
+.contact p{color:var(--soft)}
+.clist a:hover{border-color:var(--acc)}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+ <b>Andrew Prado</b>
+ <div class="links"><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+ <div>
+  <div class="hi">Hello, I'm</div>
+  <h1>Andrew Prado</h1>
+  <div class="role">Biomedical Engineer · Medical Devices and 3D Anatomical Modeling</div>
+  <p>Biomedical engineering graduate focused on medical device manufacturing, quality, patient-specific 3D modeling, and R&amp;D.</p>
+  <div class="btns">
+   <a class="btn solid" href="#contact">Get in touch</a>
+   <a class="btn" href="#experience">See my experience</a>
+  </div>
+ </div>
+ <img class="photo" src="headshot.jpg" alt="Portrait of Andrew Prado" width="280" height="280">
+</div></header>
+
+<section id="about" class="about"><div class="wrap">
+ <div>
+  <h2>About me</h2>
+  <p>I finished my B.S. in Biomedical Engineering at San Jose State University in December 2026, after starting out with an A.S. in Mathematics at West Valley College.</p>
+  <p>Most recently I was a Production and Process Engineering Intern at Olympus, where I ran and documented IQ, OQ and PQ qualification protocols and supported NCR and CAPA investigations in a regulated medical device environment. At the same time, as a visiting researcher with the UCSF Department of Surgery, I built pipelines that turn patient CT data into patient-specific craniofacial and ear models.</p>
+  <p>I enjoy work that sits between the clinic and the engineering bench, and I'm looking for a role where I can help bring medical devices from the line to the patient.</p>
+ </div>
+ <div class="facts">
+  <div><span>Based in</span><strong>San Jose, CA</strong></div>
+  <div><span>Degree</span><strong>B.S. Biomedical Engineering, SJSU (2026)</strong></div>
+  <div><span>Focus</span><strong>Medical device manufacturing, quality and 3D modeling</strong></div>
+  <div><span>Languages</span><strong>English (fluent), Spanish (proficient)</strong></div>
+ </div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+ <h2>Experience</h2>
+ <div class="jobs" id="jobs"></div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+ <h2>Skills</h2>
+ <div class="skillgrid" id="skillgrid"></div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+ <h2>Projects</h2>
+ <div class="projects" id="projlist"></div>
+</div></section>
+
+<section id="education"><div class="wrap">
+ <h2>Education and activities</h2>
+ <div class="edu">
+  <div><h3>B.S., Biomedical Engineering</h3><p>San Jose State University · December 2026</p></div>
+  <div><h3>A.S., Mathematics</h3><p>West Valley College, Saratoga · May 2024</p></div>
+  <div><h3>Member, Biomedical Engineering Society</h3><p>San Jose State University · 2024 – 2026</p></div>
+ </div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+ <h2>Let's talk</h2>
+ <p>I'm looking for my next role in biomedical engineering. The quickest way to reach me is by email.</p>
+ <div class="clist">
+  <a href="mailto:andrewprado74@gmail.com"><span>Email</span><strong>andrewprado74@gmail.com</strong></a>
+  <a href="https://www.linkedin.com/in/andrewprado"><span>LinkedIn</span><strong>linkedin.com/in/andrewprado</strong></a>
+  <div><span>Location</span><strong>San Jose, CA</strong></div>
+ </div>
+</div></section>
+
+<footer><div class="wrap">© 2026 Andrew Prado</div></footer>
+
+<script>
+{
+ const jobs=[
+  {when:"May 2026 – December 2026",title:"Production and Process Engineering Intern",at:"Olympus Corporation",bits:[
+   "Executed and documented Installation, Operational and Performance Qualification (IQ, OQ, PQ) protocols for manufacturing equipment in a regulated medical device environment",
+   "Updated qualification protocols and independently authored IQ reports following Olympus document control and GxP standards",
+   "Contributed to Project Columbus, a Lean redesign of the repair line layout under ISO 13485 that reduced touch time by 20%, completing IQ and documentation for relocated equipment",
+   "Supported Non-Conformance Report (NCR) and CAPA investigations through documentation, root cause analysis and work with cross-functional teams"]},
+  {when:"October 2026 – December 2026",title:"Visiting Researcher, Department of Surgery",at:"UCSF",bits:[
+   "Built 3D reconstruction pipelines that turn patient CT (DICOM) data into patient-specific craniofacial and ear models using 3D Slicer, InVesalius and Meshmixer",
+   "Wrote a standard operating procedure for 3D Slicer and Meshmixer segmentation that medical students use to repeat the workflow"]},
+  {when:"July 2025 – June 2026",title:"Clinician Immersion Student",at:"San Jose State University · UCSF clinical immersion program",bits:[
+   "Shadowed physicians and surgeons to understand clinical needs and medical device challenges",
+   "Observed hospital workflows and medical imaging while developing anatomical models in InVesalius, Meshmixer and nTop"]},
+  {when:"June 2024 – September 2024",title:"Lab Assistant",at:"San Jose State University",bits:[
+   "Tested prosthetic heart valves in a mock circulation loop to evaluate flow dynamics and valve performance under physiological conditions",
+   "Applied findings from earlier studies to refine heart behavior modeling and sensor integration"]}
+ ];
+ const skills=[
+  {h:"Quality and manufacturing",c:["IQ / OQ / PQ","NCR and CAPA","Root cause analysis","GxP documentation","SOP writing"]},
+  {h:"3D modeling and design",c:["SolidWorks","3D Slicer","InVesalius","Meshmixer","nTop"]},
+  {h:"Programming and tools",c:["MATLAB","Python","Arduino","Microsoft 365","Google Workspace","Windows and macOS"]}
+ ];
+ const projs=[
+  {tag:"Olympus Corporation · 2026",h:"Project Columbus: repair line redesign",p:"Helped redesign the layout of the Olympus repair line, cutting technician touch time by 20%. The team applied Lean principles to streamline how work moves between stations, removing wasted motion and handoffs, all within an ISO 13485 quality system. I owned the Installation Qualification (IQ) for equipment relocated to the new layout and prepared the documentation that went with each move, so the line could change over while staying fully compliant."},
+  {tag:"San Jose State and UCSF · 2025 – 2026",h:"FaceShift",p:"Developed a computational workflow that turns medical imaging data into patient-specific 3D anatomical models for a clinical research application. Worked with UCSF clinicians and engineers and presented progress through technical memos and research posters."},
+  {tag:"San Jose State · Fall 2025",h:"Biotransport analysis and implementation",p:"Built a MATLAB simulation of nutrient and growth factor diffusion in tissue engineering hydrogels under static culture, then analyzed the results to find what affects nutrient transport and scaffold performance."},
+  {tag:"San Jose State · Summer 2024",h:"Prosthetic heart valve testing",p:"Ran experiments on prosthetic heart valves in a mock circulation loop to measure flow dynamics and mechanical valve performance under physiological conditions."}
+ ];
+ document.getElementById('jobs').innerHTML=jobs.map(j=>`<div class="job"><div class="when">${j.when}</div><h3>${j.title}</h3><div class="at">${j.at}</div><ul>${j.bits.map(b=>`<li>${b}</li>`).join('')}</ul></div>`).join('');
+ document.getElementById('skillgrid').innerHTML=skills.map(s=>`<div><h3>${s.h}</h3><div class="chips">${s.c.map(c=>`<span class="chip">${c}</span>`).join('')}</div></div>`).join('');
+ document.getElementById('projlist').innerHTML=projs.map(p=>`<div class="proj"><div class="tag">${p.tag}</div><h3>${p.h}</h3><p>${p.p}</p></div>`).join('');
+}
+</script>
+</body>
+</html>
